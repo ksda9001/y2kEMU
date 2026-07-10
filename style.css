@@ -1,0 +1,302 @@
+﻿/* 千禧复古与Y2K美学风格设计 */
+
+body {
+    background-color: #000033;
+    background-image: 
+        linear-gradient(rgba(0, 255, 204, 0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 255, 204, 0.1) 1px, transparent 1px);
+    background-size: 20px 20px;
+    color: #00ffcc;
+    font-family: "SimSun", "Courier New", monospace;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    cursor: crosshair;
+}
+
+/* 跑马灯 */
+.top-marquee {
+    background: #ff007f;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 5px 0;
+    border-bottom: 3px double #00ffcc;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+/* 头部闪烁大标题 */
+.retro-header {
+    text-align: center;
+    background: linear-gradient(45deg, #000066, #ff007f);
+    padding: 20px;
+    border: 4px ridge #00ffcc;
+    margin-bottom: 20px;
+    box-shadow: 5px 5px 0px #00ffff;
+}
+
+.glitch-title {
+    font-size: 3rem;
+    margin: 0;
+    color: #ffffff;
+    text-shadow: 3px 3px 0px #ff007f, -3px -3px 0px #00ffff;
+    letter-spacing: 3px;
+}
+
+@keyframes blink {
+    0%, 49% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+}
+
+.blink-text {
+    color: #ffff00;
+    font-weight: bold;
+    animation: blink 1s infinite;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* 主布局 */
+.main-layout {
+    display: flex;
+    gap: 20px;
+}
+
+.sidebar {
+    width: 250px;
+    flex-shrink: 0;
+}
+
+.content-area {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* 经典的Windows视窗样式 */
+.win-window {
+    background: #c0c0c0;
+    border-top: 2px solid #fff;
+    border-left: 2px solid #fff;
+    border-right: 2px solid #808080;
+    border-bottom: 2px solid #808080;
+    box-shadow: 1px 1px 0px #000;
+    color: #000;
+    margin-bottom: 15px;
+}
+
+.win-title {
+    background: linear-gradient(90deg, #000080, #1084d0);
+    color: white;
+    padding: 4px 8px;
+    font-weight: bold;
+    font-size: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: sans-serif;
+}
+
+.win-title::after {
+    content: "❌";
+    cursor: pointer;
+    background: #c0c0c0;
+    color: black;
+    font-size: 9px;
+    padding: 1px 3px;
+    border-top: 1px solid #fff;
+    border-left: 1px solid #fff;
+    border-right: 1px solid #808080;
+    border-bottom: 1px solid #808080;
+}
+
+.win-body {
+    padding: 10px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* 导航链接 */
+.nav-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links li {
+    margin-bottom: 5px;
+}
+
+.nav-links a {
+    display: block;
+    color: #000;
+    text-decoration: none;
+    padding: 4px 8px;
+    border: 1px dashed transparent;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    background: #000080;
+    color: #fff;
+    border: 1px dashed #ffff00;
+}
+
+/* 音乐播放器 */
+.music-player {
+    background: #1a1a1a;
+    color: #00ff00;
+    border: 2px solid #555;
+}
+.music-player .win-title {
+    background: #333;
+}
+.track-name {
+    font-size: 11px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    background: #000;
+    padding: 4px;
+    margin-bottom: 6px;
+    border: 1px inset #555;
+}
+.progress-bar {
+    height: 6px;
+    background: #333;
+    border: 1px solid #555;
+    margin-bottom: 8px;
+}
+.progress-fill {
+    width: 65%;
+    height: 100%;
+    background: #00ff00;
+}
+.player-controls {
+    display: flex;
+    gap: 4px;
+}
+.player-controls button {
+    flex: 1;
+    background: #c0c0c0;
+    border: 1px solid #fff;
+    font-size: 11px;
+    cursor: pointer;
+    padding: 2px;
+}
+.blink-btn {
+    animation: blink 1.2s infinite;
+    font-weight: bold;
+    color: #ff0000;
+}
+
+/* 访客计数器 */
+.counter-box {
+    border: 2px dashed #ff007f;
+    padding: 10px;
+    text-align: center;
+    background: rgba(0,0,0,0.6);
+    color: #ffff00;
+}
+.counter-digits {
+    margin: 8px 0;
+}
+.counter-digits span {
+    background: #000;
+    color: #ff0000;
+    font-family: monospace;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 2px 5px;
+    margin: 0 1px;
+    border: 1px solid #ff007f;
+    box-shadow: inset 0 0 3px red;
+}
+
+/* 内容卡片 */
+.grid-gallery {
+    display: flex;
+    gap: 15px;
+}
+.card {
+    flex: 1;
+    background: #fff;
+    border: 2px inset #fff;
+    padding: 10px;
+    color: #000;
+}
+.card h3 {
+    margin-top: 0;
+    font-size: 14px;
+    color: #0000aa;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 4px;
+}
+
+/* 留言板 */
+.comment-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.comment-item {
+    background: #e6e6e6;
+    padding: 8px;
+    border-left: 4px solid #ff007f;
+}
+.comment-item .user {
+    font-weight: bold;
+    color: #000080;
+}
+.comment-item .time {
+    font-size: 11px;
+    color: #666;
+    margin-left: 10px;
+}
+.comment-item p {
+    margin: 5px 0 0 0;
+}
+
+/* 页脚与经典微型图标 */
+.retro-footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 15px;
+    font-size: 12px;
+    border-top: 2px dashed #00ffcc;
+}
+.badge {
+    display: inline-block;
+    padding: 2px 6px;
+    font-size: 10px;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin: 0 5px;
+    border: 1px solid;
+}
+.ie-badge {
+    background: #0044ff;
+    color: #fff;
+    border-color: #00ffff;
+}
+.n-badge {
+    background: #ff5500;
+    color: #fff;
+    border-color: #ffff00;
+}
+
+/* 鼠标跟随星星特效节点 */
+.star {
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    background: #ffff00;
+    pointer-events: none;
+    border-radius: 50%;
+    box-shadow: 0 0 4px #ffff00;
+}
