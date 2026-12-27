@@ -4,6 +4,13 @@ English · [简体中文](README.md)
 
 A static nostalgic website inspired by early-2000s web design, Windows-style panels and the Y2K aesthetic. It is a visual experiment, not a complete operating-system emulator.
 
+
+## Try the scene
+
+Open `index.html` or serve it locally. Move the pointer across the page to see multicolored stars; inspect the scrolling announcement, mock player and retro windows. Click a window title bar's right-hand area to hide that window, then reload the page to restore it. Player buttons and guestbook examples are decorations, not media or posting functions.
+
+**If some badges do not appear:** the artwork includes external images, so opening locally does not guarantee all of them load. The main HTML/CSS/JS scene does not require npm. If the animated or blinking elements are uncomfortable, close the page rather than assuming a reduced-motion preference is implemented.
+
 ## Experience
 
 - Scrolling announcements, blinking headlines, multicolored cursor-star trails, retro navigation and window styling.
